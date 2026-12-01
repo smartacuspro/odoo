@@ -10,7 +10,7 @@ services:
       POSTGRES_USER: ${DB_USER}
       POSTGRES_PASSWORD: ${DB_PASSWORD}
     volumes:
-      - odoo-db-data:/var/lib/postgresql/data
+      - odoo-db18-data:/var/lib/postgresql
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
@@ -81,5 +81,5 @@ secrets:
     environment: GITHUB_TOKEN
 
 volumes:
-  odoo-db-data:
+  odoo-db18-data:
   odoo-web-data:
