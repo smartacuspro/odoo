@@ -28,3 +28,6 @@
 [submodule "addons/dispatch"]
 	path = addons/dispatch
 	url = https://github.com/ordomatics/dispatch.git
+[submodule "addons/editor"]
+	path = addons/editor
+	url = https://github.com/paparasse/editor.git
