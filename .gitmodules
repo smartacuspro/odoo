@@ -30,4 +30,4 @@
 	url = https://github.com/ordomatics/dispatch.git
 [submodule "addons/editor"]
 	path = addons/editor
-	url = https://github.com/ordomatics/editor.git
+	url = https://github.com/paparasse/editor.git
