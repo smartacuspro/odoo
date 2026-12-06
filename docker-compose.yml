@@ -54,6 +54,7 @@ services:
       # path rather than /mnt/extra-addons/client/smartacus, so mount it too
       # to avoid manually re-copying after every JS/CSS edit in local dev.
       - ./addons/smartacus:/mnt/extra-addons/smartacus
+      - ./addons/editor:/mnt/extra-addons/editor
       - ./logs:/var/log/odoo
     restart: unless-stopped
     healthcheck:
