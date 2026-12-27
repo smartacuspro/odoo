@@ -31,3 +31,6 @@
 [submodule "addons/editor"]
 	path = addons/editor
 	url = https://github.com/paparasse/editor.git
+[submodule "addons/call-center"]
+	path = addons/call-center
+	url = https://github.com/ordomatics/call-center.git
